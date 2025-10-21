@@ -1,0 +1,22 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.log
+*.db
+*.db-journal
+*.idea/
+*.vscode/
+*.DS_Store
+
+# Rider
+.idea/
+
+# Publish output
+/publish/
+
+# Lock files
+project.lock.json

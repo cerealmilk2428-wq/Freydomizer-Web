@@ -1,0 +1,37 @@
+﻿:root{
+  --bg:#071227;
+  --card:#071127;
+  --accent:#ff6b6b;
+  --muted:#9aa6b2;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Segoe UI,Roboto,Arial;background:linear-gradient(135deg,#081229 0%, #001018 100%);color:#e6eef7}
+.container{max-width:1100px;margin:28px auto;padding:20px}
+.title{text-align:center;font-size:2.2rem;margin-bottom:18px;color:#fff}
+.controls{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.add-area{flex:1;min-width:280px;display:flex;gap:8px;align-items:center}
+.add-area input{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:inherit}
+.btn{background:linear-gradient(90deg,#ff9a9e,#fecfef);border:none;padding:10px 14px;border-radius:8px;cursor:pointer;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,0.45);color:#102027}
+.btn.secondary{background:linear-gradient(90deg,#dbeafe,#c7f9ff);color:#042a3f}
+.spin-controls{display:flex;flex-direction:column;gap:10px;align-items:center;margin-top:12px}
+.spin{padding:16px 28px;font-size:1.1rem;border-radius:999px;background:linear-gradient(90deg,#7b61ff,#ff8ba7);color:white}
+.wheel-area{display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.wheel-wrap{position:relative;width:600px;height:600px;display:flex;align-items:center;justify-content:center}
+#wheelCanvas{border-radius:50%;box-shadow:0 20px 50px rgba(2,6,23,0.7);transform-origin:center center; /* no CSS transition: JS drives animation */ }
+.pointer{position:absolute;top:-16px;left:50%;transform:translateX(-50%);font-size:2.2rem;color:#ffefc9;text-shadow:0 2px 6px rgba(0,0,0,0.6)}
+.prize-list{list-style:none;padding:0;margin:0;max-height:220px;overflow:auto;width:320px}
+.prize-list li{background:linear-gradient(90deg,#071127,#08112a);margin:6px 0;padding:10px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid rgba(255,255,255,0.02);cursor:pointer}
+.prize-list li:hover{transform:translateX(6px);transition:transform .15s}
+.result{min-height:36px;padding:8px 16px;border-radius:18px;background:linear-gradient(90deg,#0b1220,#071027);border:1px solid rgba(255,255,255,0.02);display:flex;align-items:center;color:#fff}
+.footer{text-align:center;color:var(--muted);margin-top:18px}
+
+/* duration selector */
+.duration-area{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.duration-area input[type="radio"]{margin-right:6px}
+
+@media(max-width:900px){
+  .wheel-wrap{width:420px;height:420px}
+  #wheelCanvas{width:420px;height:420px}
+  .prize-list{width:100%}
+}

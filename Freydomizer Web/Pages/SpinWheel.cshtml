@@ -1,0 +1,47 @@
+﻿@page
+@model SpinWheelWebsite.Pages.SpinWheelModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<main class="container">
+    <h1 class="title">Spin the Wheel</h1>
+
+    <section class="controls">
+        <div class="add-area">
+            <input id="nameInput" placeholder="Enter a name and press Add or Enter" />
+            <button id="addBtn" class="btn">Add</button>
+            <button id="resetBtn" class="btn secondary">Reset Defaults</button>
+        </div>
+
+        <div class="list-area">
+            <h2>Participants</h2>
+            <ul id="prizeList" class="prize-list" aria-live="polite"></ul>
+        </div>
+    </section>
+
+    <section class="wheel-area">
+        <div class="wheel-wrap">
+            <canvas id="wheelCanvas" width="600" height="600" aria-label="Spin wheel"></canvas>
+            <div id="pointer" class="pointer">▼</div>
+        </div>
+
+        <div class="spin-controls">
+            <div class="duration-area" aria-label="Spin duration">
+                <span style="margin-right:8px;color:#e6eef7;font-weight:600">Duration:</span>
+                <label style="margin-right:10px">
+                    <input type="radio" name="spinDuration" value="5" checked /> Short (5s)
+                </label>
+                <label>
+                    <input type="radio" name="spinDuration" value="10" /> Long (10s)
+                </label>
+            </div>
+
+            <button id="spinBtn" class="btn spin">SPIN</button>
+            <div id="result" class="result" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <footer class="footer">Add as many names as you want. Click a name or Remove to delete it.</footer>
+</main>
+
+<link rel="stylesheet" href="~/css/spinwheel.css" />
+<script src="~/js/spinwheel.js"></script>
